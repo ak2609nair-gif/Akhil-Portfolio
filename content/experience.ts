@@ -2,7 +2,7 @@
 
 export const alchemyLevels = [
   {
-    title: "Junior UX designer",
+    title: "UX designer",
     when: "2025 – now",
     body: "Owned flows end to end for DHS, Impex, Amaron, Grizzly Force and Evergreen, and led design on a real-estate website. Since March 2026 I also do the creative-technologist work: eleven client websites designed, built and hosted, three of them moved off Webflow.",
   },

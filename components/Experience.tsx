@@ -8,7 +8,7 @@ export default function Experience() {
         <h2 id="xp-title" className="h2">
           Work experience
         </h2>
-        <p className="lead">From intern to junior UX designer at Alchemy, and now also the person who builds every client website.</p>
+        <p className="lead">From intern to UX designer at Alchemy, and now also the person who builds every client website.</p>
       </div>
       <ol className="timeline">
         {resume.experience.map((j, i) => (

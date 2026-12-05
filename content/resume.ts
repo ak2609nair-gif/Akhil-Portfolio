@@ -41,10 +41,10 @@ export const resume = {
 
   experience: [
     {
-      title: "Junior UX Designer",
+      title: "UX Designer",
       company: "Alchemy",
       location: "Ahmedabad, India",
-      dates: "2025 – Present", // TODO(Akhil): exact month you became Junior UX Designer
+      dates: "2025 – Present", // TODO(Akhil): exact start month
       bullets: [
         "Since March 2026 also do creative-technologist work: built and shipped 11 client websites as the only website builder in a 40+ developer company, using AI-assisted design-to-code, Next.js and React on Vercel and cPanel.",
         "Moved 3 sites (FAHM, Evergreen Seamless, Alchemy) off Webflow to self-hosted Next.js, ending monthly fees.",

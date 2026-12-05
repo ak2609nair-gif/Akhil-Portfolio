@@ -30,7 +30,7 @@ export const profile = {
   ],
 
   bio: [
-    "I'm Akhil, a junior UX designer at Alchemy in Ahmedabad and a second-year MDes UX student at Symbiosis Institute of Design. Since March 2026 I also build every client website the company ships.",
+    "I'm Akhil, a UX designer at Alchemy in Ahmedabad and a second-year MDes UX student at Symbiosis Institute of Design. Since March 2026 I also build every client website the company ships.",
     "Most of my work is the part of a product nobody shows in a pitch: inspection apps, admin panels, ERP document flows, payroll and rewards. That usually means working inside someone else's design system and getting several stakeholders to agree on one flow.",
     "I studied computer science before design, so when AI made it possible to design in code, I moved fast. Next I want to own a product and go deep on the people who use it.",
   ],
